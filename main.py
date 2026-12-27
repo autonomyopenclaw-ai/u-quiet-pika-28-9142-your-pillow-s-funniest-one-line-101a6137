@@ -2,7 +2,7 @@
 import os
 
 OUTPUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-COMPLAINT = "After years of your drool, sweat and midnight elbows, the least you could do is flip me over once in a while."
+COMPLAINT = "After years of your drool, midnight elbows and 3 a.m. face-plants, getting flipped is my only spa day."
 
 def main():
     os.makedirs(OUTPUT_DIR, exist_ok=True)
